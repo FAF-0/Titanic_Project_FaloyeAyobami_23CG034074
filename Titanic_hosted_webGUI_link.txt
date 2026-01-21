@@ -2,5 +2,5 @@ Name: Faloye Ayobami
 Matric Number: 23CG034074
 Machine Learning Algorithm Used: Random Forest Classifier
 Model persistence method used: Joblib
-Live URL of the hosted application: [PENDING_DEPLOYMENT]
-GitHub repository link: [PENDING_GITHUB_PUSH]
+Live URL of the hosted application: https://titanic-project-faloyeayobami-23cg034074.onrender.com/
+GitHub repository link: https://github.com/FAF-0/Titanic_Project_FaloyeAyobami_23CG034074
