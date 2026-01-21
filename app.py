@@ -60,9 +60,16 @@ def predict():
 
         # Predict
         prediction = model.predict(features_scaled)
+        probability = model.predict_proba(features_scaled)[0]
+        
+        # Get probability of the predicted class
+        # probability is [prob_0, prob_1]
+        confidence = probability[1] if prediction[0] == 1 else probability[0]
+        confidence_percent = round(confidence * 100, 1)
+
         output = 'Survived' if prediction[0] == 1 else 'Did Not Survive'
 
-        return render_template('index.html', prediction_text=f'Prediction: {output}')
+        return render_template('index.html', prediction_text=f'Prediction: {output}', confidence_text=f'Confidence: {confidence_percent}%')
 
     except Exception as e:
         return render_template('index.html', prediction_text=f'Error occurred: {str(e)}')
